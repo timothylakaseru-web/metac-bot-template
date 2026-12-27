@@ -86,14 +86,14 @@ class SpringTemplateBot2027(ForecastBot):
         ...
         llms={  # choose your model names or GeneralLlm llms here, otherwise defaults will be chosen for you
             "default": GeneralLlm(
-                model="openrouter/anthropic/claude-opus-5.5", # "openrouter/openai/gpt-6-sol", etc (see docs for litellm)
+                model=""gemini/gemini-2.5-flash", etc (see docs for litellm)
                 temperature=0.3,
                 timeout=160,
                 allowed_tries=2,
             ),
-            "summarizer": "openrouter/anthropic/claude-haiku-5.5",
+            "summarizer": "gemini/gemini-2.5-flash",
             "researcher": "asknews/news-summaries",
-            "parser": "openrouter/anthropic/claude-haiku-5.5",
+            "parser": "gemini/gemini-2.5-flash",
         },
     )
     ```
