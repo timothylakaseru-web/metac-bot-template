@@ -86,7 +86,7 @@ class SpringTemplateBot2027(ForecastBot):
         ...
         llms={  # choose your model names or GeneralLlm llms here, otherwise defaults will be chosen for you
             "default": GeneralLlm(
-                model=""gemini/gemini-2.5-flash", etc (see docs for litellm)
+                model= "gemini/gemini-2.5-flash", etc (see docs for litellm)
                 temperature=0.3,
                 timeout=160,
                 allowed_tries=2,
