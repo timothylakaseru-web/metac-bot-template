@@ -84,7 +84,7 @@ class SpringTemplateBot2027(ForecastBot):
     ```python
     my_bot = MyBot(
         ...
-        llms={  # choose your model names or GeneralLlm llms here, otherwise defaults will be chosen for you
+        llms={  
             "default": GeneralLlm(
                 model= "gemini/gemini-2.5-flash", etc (see docs for litellm)
                 temperature=0.3,
