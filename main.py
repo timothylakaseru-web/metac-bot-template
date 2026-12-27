@@ -92,7 +92,7 @@ class SpringTemplateBot2027(ForecastBot):
                 allowed_tries=2,
             ),
             "summarizer": "gemini/gemini-2.5-flash",
-            "researcher": "asknews/news-summaries",
+            "researcher": "NoResearch",
             "parser": "gemini/gemini-2.5-flash",
         },
     )
